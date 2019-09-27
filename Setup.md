@@ -14,7 +14,7 @@ _**Note:** If the given password is wrong, you can Reset the Wi-fi settings by h
 <br/>
 In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.<br/>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/Image_2.png" width="700"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Image.PNG" width="700"/> </br></br>
 
 <br/><br/>
 Default  HomeKit code is `021-82-017`.
@@ -32,7 +32,7 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 
 # Barometric Pressure calibration
 
-
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/eve.gif" width="700"/> </br></br>
 
 # Reset
 
