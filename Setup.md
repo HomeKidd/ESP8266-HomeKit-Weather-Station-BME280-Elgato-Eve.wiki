@@ -23,7 +23,7 @@ Default  HomeKit code is `021-82-017`.
 Also You can scan this HomeKit QR code:
 
 <br/>
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/weather_qrcode.png" width="250"> <br/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/weather_qrcode.png" width="250"> <br/>
 
 <br/>
 
