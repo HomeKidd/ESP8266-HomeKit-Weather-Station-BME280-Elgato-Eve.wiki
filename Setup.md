@@ -23,7 +23,7 @@ Default  HomeKit code is `021-82-017`.
 Also You can scan this HomeKit QR code:
 
 <br/>
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/airquality_qrcode.png" width="250"> <br/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/weather_qrcode.png" width="250"> <br/>
 
 <br/>
 
@@ -31,8 +31,15 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
  <br/> 
 
 # Barometric Pressure calibration
+The sensor works the same as an original [Elgato EVE Degree](https://www.evehome.com/en/eve-degree).</br>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/eve.gif" width="700"/> </br></br>
+To calibrate - for proper data - the barometric pressure based on your home's altitude, please download [Elgato EVE app](https://itunes.apple.com/app/elgato-eve/id917695792)!</br>
+
+After successful pairing, find the Sensor, and click the `Gear icon` at the upper right corner and after this, click on `Elevation tab`. After that, click on `Detect` and go back to the main accessory page! EVE needs your location for these step! The Sensor will save this setting until you factory reset the module!</br></br>
+
+Other thing to mention is sadly **HomeKit NOT supports barometric pressure at the moment**, so you'll need 3rd party HomeKit apps (eg.: EVE) for reading these values!</br></br>
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/eve.gif" width="350"/> </br></br>
 
 # Reset
 
