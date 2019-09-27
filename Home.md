@@ -18,7 +18,7 @@ This project is based on ESP8266 modul, a cheap [Bosch BME280](http://s.click.al
 </a> </br></br>
 
 **Features:**
-* Temerature Measuring
+* Temperature Measuring
 * Humidity Measuring
 * Barometric Pressure Measuring _(only in 3rd party HomeKit apps!)_
 * Custom characteristic for detecting your altitude _(used for proper pressure calculation)_
