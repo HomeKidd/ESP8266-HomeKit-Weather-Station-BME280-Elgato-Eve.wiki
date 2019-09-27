@@ -1,6 +1,7 @@
 # To Do List
 
 * Add OTA support for Over-The-Air updates!
+* Custom characteristic for temperature offset
 * Design a custom, 3D printable housing 🤓👨‍🔧
 * More... </br>
 
