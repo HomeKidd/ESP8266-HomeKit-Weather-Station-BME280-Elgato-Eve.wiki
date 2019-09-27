@@ -1,0 +1,33 @@
+# Welcome to the ESP8266  HomeKit Weather Station wiki!
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/>
+
+[![Instagram URL](https://img.shields.io/twitter/url/https/www.instagram.com/homekidd?label=Follow&logo=instagram&style=social)](https://www.instagram.com/homekidd) [![FaceBook URL](https://img.shields.io/twitter/url/https/www.facebook.com/HomeKiid?label=Like&logo=facebook&style=social)](https://www.facebook.com/HomeKiid) [![YouTube URL](https://img.shields.io/twitter/url/https/www.youtube.com/channel/UCkqC_6j1uyYVv7SO3jPe7KA?label=Follow&logo=youtube&style=social)](https://www.youtube.com/channel/UCkqC_6j1uyYVv7SO3jPe7KA)
+
+------
+
+## Basic information
+
+This project is based on ESP8266 modul, a cheap [Bosch BME280](http://s.click.aliexpress.com/e/uTY0Z6C) sensor  that can be found on AliExpress! </br></br>
+
+**The sensor works the same as  [Elgato EVE Degree](https://www.evehome.com/en/eve-degree)!**
+</br>
+
+<a href="http://s.click.aliexpress.com/e/uTY0Z6C">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/BME280" width="350">
+</a> </br></br>
+
+**Features:**
+* Temerature Measuring
+* Humidity Measuring
+* Barometric Pressure Measuring _(only in 3rd party HomeKit apps!)_
+* Custom characteristic for detecting your altitude _(used for proper pressure calculation)_
+* Reset button
+
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Image.PNG" width="750"/> </br></br>
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/schematic.png" width="450">
+
+------
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/>
