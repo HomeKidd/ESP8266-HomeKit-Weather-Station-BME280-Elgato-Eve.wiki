@@ -2,7 +2,7 @@
 
 * Add OTA support for Over-The-Air updates!
 * Custom characteristic for temperature offset
-* Add support for `Sensor Fault` detection within HomeKit
+* ~~Add support for `Sensor Fault` detection within HomeKit~~
 * Design a custom, 3D printable housing 🤓👨‍🔧
 * More... </br>
 
