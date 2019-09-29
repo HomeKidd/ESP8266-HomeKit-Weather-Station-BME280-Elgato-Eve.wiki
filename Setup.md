@@ -32,7 +32,7 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 
 ### Sensor Fault Detection
 
-I've added  _HomeKit Characteristic_ for detecting general fault. <br/> If the DHT22 and/or the iAQ Core-C sensor doesn't work properly, HomeKit will nofify you about this problem!</br></br>
+I've added  _HomeKit Characteristic_ for detecting general fault. <br/> If the BME280 doesn't work properly, HomeKit will nofify you about this problem!</br></br>
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/XS_fault.png" width="350"/> </br></br>
 
