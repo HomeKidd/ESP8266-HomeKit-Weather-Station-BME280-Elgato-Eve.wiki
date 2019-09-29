@@ -34,7 +34,7 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 
 I've added  _HomeKit Characteristic_ for detecting general fault. <br/> If the BME280 doesn't work properly, HomeKit will nofify you about this problem!</br></br>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/XS_fault.png" width="350"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/XS_fault.png" width="350"/> </br></br>
 
 # Barometric Pressure calibration
 The sensor works the same as an original [Elgato EVE Degree](https://www.evehome.com/en/eve-degree).</br>
