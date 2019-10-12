@@ -8,7 +8,7 @@
 * New UI for the OLED display
 * Switching display on/off
 * Data history
-* Design a custom, 3D printable housing that looks like Elgato Eve Degree 🤓👨‍🔧
+* Design a custom, 3D printable housing that looks like [Elgato Eve Degree](https://www.evehome.com/en/eve-degree) 🤓👨‍🔧
 * More... </br>
 
 
