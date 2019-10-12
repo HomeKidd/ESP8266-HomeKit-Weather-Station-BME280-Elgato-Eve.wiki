@@ -18,6 +18,7 @@
 
 * This sensor also has an option for resetting to factory default. Long pressing for 10 seconds a button connected to `GPIO0 and GND` will reset the sensor!
 
+* OLED screen using `GPIO13 - SDA` _(Wemos D7)_ and `GPIO14 - SCL` _(Wemos D5)_ pins
 
 <a href="http://s.click.aliexpress.com/e/uTY0Z6C">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/BME280" width="250">
