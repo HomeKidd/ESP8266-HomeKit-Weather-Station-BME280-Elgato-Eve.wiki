@@ -29,9 +29,13 @@
 
 ### Schematic
 
+**Using without screen:**
+
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/schematic.png" width="650"> </br></br>
 
+**With OLED screen:**
 
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Screen_schematic.png" width="650"> </br></br>
 ------
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)
