@@ -50,9 +50,9 @@ Other thing to mention is sadly **HomeKit NOT supports barometric pressure at th
 # OLED Screen Support
 
 The sensor can be setup with an SSD1306 OLED screen that using `i2c bus` connection and `128x64px` resolution.
-`Temperature Display Units` can be changed between Celsius/Fahrenheit within Eve app. The Barometric Pressure also
+`Temperature Display Units` can be changed between Celsius/Fahrenheit within Eve app. <br/> 
+The Barometric Pressure also
 will swicth to **inHg** instead of hPa! _(future release, its not working yet)_
-_**Note:** This is a beta feature, display units can't be changed at the moment!_
  <br/> 
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/ElgatoEveDegree.PNG" width="350"/> </br></br>
