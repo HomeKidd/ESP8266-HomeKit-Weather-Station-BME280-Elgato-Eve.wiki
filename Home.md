@@ -13,6 +13,14 @@ This project is based on ESP8266 modul, a cheap [Bosch BME280](http://s.click.al
 **The sensor works the same as  [Elgato EVE Degree](https://www.evehome.com/en/eve-degree)!**
 </br>
 
+**New Features in v2.x.x:**
+* Added support for SSD1306 Oled display _(only i2c bus version, 128x64px)_ <br/>
+   OLED screen using `GPIO13 - SDA` (Wemos D7) and `GPIO14 - SCL` (Wemos D5) pins <br/>
+  _**Please keep in mind this feature is still in development!**_
+  
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/oled_gif.gif" class="center" width="250"/>
+**If you don't want to use OLED screen, please install the [latest 1.x.x release](https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/releases)!** 
+
 <a href="http://s.click.aliexpress.com/e/uTY0Z6C">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/BME280" width="350">
 </a> </br></br>
