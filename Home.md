@@ -18,7 +18,8 @@ This project is based on ESP8266 modul, a cheap [Bosch BME280](http://s.click.al
    OLED screen using `GPIO13 - SDA` (Wemos D7) and `GPIO14 - SCL` (Wemos D5) pins <br/>
   _**Please keep in mind this feature is still in development!**_ </br>
   
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/oled_gif.gif" class="center" width="250"/></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/oled_gif.gif" class="center" width="250"/></br></br>
+
 **If you don't want to use OLED screen, please install the [latest 1.x.x release](https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/releases)!** </br></br>
 
 <a href="http://s.click.aliexpress.com/e/uTY0Z6C">
