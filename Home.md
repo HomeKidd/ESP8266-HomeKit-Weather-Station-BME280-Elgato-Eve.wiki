@@ -7,11 +7,26 @@
 ------
 
 ## Basic information
+**The sensor works the same as  [Elgato EVE Degree](https://www.evehome.com/en/eve-degree)!**
+</br>
+
+**Features:**
+
+* Temperature Measuring
+* Humidity Measuring
+* Barometric Pressure Measuring _(only in 3rd party HomeKit apps!)_
+* Custom characteristic for detecting your altitude _(used for proper barometric calculation)_
+* Support for SSD1306 OLED screen
+* Switching Temperature Display Units between Celsius and Fahrenheit _(also Barometric Pressure between hPa/inHg)_
+* Reset button 
+* ~~Data history~~ (not reliable enough, so its beta)
 
 This project is based on ESP8266 modul, a cheap [Bosch BME280](http://s.click.aliexpress.com/e/uTY0Z6C) sensor  that can be found on AliExpress! </br></br>
 
-**The sensor works the same as  [Elgato EVE Degree](https://www.evehome.com/en/eve-degree)!**
-</br>
+<a href="http://s.click.aliexpress.com/e/uTY0Z6C">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/BME280" width="350">
+</a> </br></br>
+
 
 **New Features in v2.x.x:**
 * Added support for SSD1306 Oled display _(only i2c bus version, 128x64px)_ <br/>
@@ -21,18 +36,6 @@ This project is based on ESP8266 modul, a cheap [Bosch BME280](http://s.click.al
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/oled_gif.gif" class="center" width="250"/></br></br>
 
 **If you don't want to use OLED screen, please install the [latest 1.x.x release](https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/releases)!** </br></br>
-
-<a href="http://s.click.aliexpress.com/e/uTY0Z6C">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/BME280" width="350">
-</a> </br></br>
-
-**Features:**
-* Temperature Measuring
-* Humidity Measuring
-* Barometric Pressure Measuring _(only in 3rd party HomeKit apps!)_
-* Custom characteristic for detecting your altitude _(used for proper pressure calculation)_
-* ~~Data history~~ (not reliable enough, so its beta)
-* Reset button
 
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Image.PNG" width="750"/> </br></br>
