@@ -32,7 +32,9 @@ At first you need to download three bin files [rboot.bin](https://github.com/Hom
 ![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280?color=yellow&label=Latest%20Release)<br/>
 [rboot.bin](https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/releases/download/1.0.1/rboot.bin)<br/>
 [blank_config.bin](https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/releases/download/1.0.1/blank_config.bin)<br/>
-[main.bin](https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/releases/download/2.0.2/main.bin)<br/>
+[main.bin](https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/releases/download/2.0.2/main.bin)
+<br/>
+<br/>
 **If you don't want to use OLED screen, please install the [latest 1.x.x release](https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/releases)!** </br>
 <br/>
 <br/>
