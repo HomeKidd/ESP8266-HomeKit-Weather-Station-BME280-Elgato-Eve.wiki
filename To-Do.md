@@ -4,6 +4,7 @@
 * Custom characteristic for temperature offset
 * ~~New UI for the OLED display~~
 * ~~Switching display on/off~~
+* ~~Auto turn off display after X minutes to prevent OLED burn-in~~
 * Data history
 * ~~Custom PCB for 3D printable case~~
 * Design a custom, 3D printable housing that looks like [Elgato Eve Degree](https://www.evehome.com/en/eve-degree) 🤓👨‍🔧
