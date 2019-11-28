@@ -6,6 +6,7 @@
 [NodeMCU](http://s.click.aliexpress.com/e/bnbID3I0) or [Wemos D1 Mini](http://s.click.aliexpress.com/e/cNs6B9UU)<br/>
 [Bosch BME280 I2C bus sensor](http://s.click.aliexpress.com/e/uTY0Z6C)<br/>
 [0.96” OLED display](http://s.click.aliexpress.com/e/MDtCJShi)<br/>
+[1.3” OLED display](http://s.click.aliexpress.com/e/ecIWJxcM)<br/>
 [Temperature Sensor Housing](http://s.click.aliexpress.com/e/C7rV52RQ)<br/>
 [Tactile button](http://s.click.aliexpress.com/e/DnJQfIaG)<br/>
 [Jumper cables](http://s.click.aliexpress.com/e/bL5BmYl2)<br/><br/>
