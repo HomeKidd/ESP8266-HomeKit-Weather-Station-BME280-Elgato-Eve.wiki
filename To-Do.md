@@ -14,3 +14,12 @@
 * ~~`Temperature display Units` characteristic for switching between Celsius/Fahrenheit display~~
 
 **If you have any ideas or possible bugs, please open an Issue!** </br>
+
+---
+
+# WeatherUndergound HomeKit PWS
+
+Also I've 3 BME280 HomeKit Weather stations. All of these are capable of uploading data to WunderGround 😄 
+Maybe I'll release a version of that code too 🤓
+
+<a href="https://www.wunderground.com/dashboard/pws/IGYNGYS6"><img src="http://banners.wunderground.com/cgi-bin/banner/ban/wxBanner?bannertype=wxstnsticker_metric&weatherstationcount=IGYNGYS6" height="150" width="150" border="0" alt="Weather Underground PWS IGYNGYS6" /></a>
