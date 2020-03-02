@@ -11,7 +11,7 @@
 * ~~Add support for `Sensor Fault` detection within HomeKit~~
 * ~~Add support for _SSD1306_ OLED Screen~~
 * ~~`Temperature display Units` characteristic for switching between Celsius/Fahrenheit display~~
-* ~~Add a simple [Avarege Filter](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/)for sensor measurements~~
+* ~~Add a simple [Avarege Filter](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/) for sensor measurements~~
 
 
 **If you have any ideas or possible bugs, please open an Issue!** </br>
