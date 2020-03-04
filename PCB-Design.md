@@ -10,7 +10,7 @@
 New version on PCB has connectors for 1.3" SSD1306 OLED screen and BME280 sensor and all the necessary parts. The PCB has 48x48mm dimensions and an USB connection for power.
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
-[SHT3X sensors](http://s.click.aliexpress.com/e/qAfJeXuk)<br/>
+[Bosch BME280 I2C bus sensor](http://s.click.aliexpress.com/e/uTY0Z6C)<br/>
 [1.3” SSD1306 OLED display](http://s.click.aliexpress.com/e/_sq6JHh)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
