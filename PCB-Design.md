@@ -13,23 +13,22 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/H4c054335da7d4a5a8981a0c703e1d062l.jpg_350x350.jpg)
 
-## v2.x.x PCB
+## v3.x.x PCB
 
-New version on PCB has connectors for 1.3" SSD1306 OLED screen and BME280 sensor and all the necessary parts. The PCB has 48x48mm dimensions and an USB connection for power.
+New version of PCB has connectors for 1.3" SSD1306 OLED screen and BME280 sensor and all the necessary parts with **USB Type-C connector**. The PCB has 48x48mm dimensions and an USB connection for power.
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [Bosch BME280 I2C bus sensor](http://s.click.aliexpress.com/e/uTY0Z6C)<br/>
 [1.3” SSD1306 OLED display](https://s.click.aliexpress.com/e/_d7Bj0V3)<br/>
-[SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
-[SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
+[SMD 0805 resistors (10K, 5.1K)](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
+[SMD 0805 capacitors (10uF, 100nF)](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
 [4.5x4.5 button](http://s.click.aliexpress.com/e/_sf0SIO)<br/>
-[2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
-[microUSB 5.9mm 5P](http://s.click.aliexpress.com/e/_rxdiYi)<br/>
+[USB Type-C](https://s.click.aliexpress.com/e/_A0JKIa)<br/>
 [2.54mm 90 degree female header](http://s.click.aliexpress.com/e/_s4xNOs)<br/>
+[2.54mm header (optional)](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 
-
-**You can download the PCB Gerber files from [here](https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/HomeKid_Weather_v2.1.0.zip).**
+** PCBs can be ordered from PCBWay [here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_Weather_Station_Temperature_Sensor_Eve_Degree_Bosch_BME280.html).**
 
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/HomeKid_weather_PCB_front.png" width="350">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/HomeKid_weather_PCB_back.png" width="350">
@@ -39,6 +38,8 @@ New version on PCB has connectors for 1.3" SSD1306 OLED screen and BME280 sensor
 |  -------------  |  -------------  |  -------------  |
 |  R1  |  10K Ω   |  SMD 0805   |
 |  R2   |  10K Ω   |  SMD 0805   |
+|  R3   |  5.1K Ω   |  SMD 0805   |
+|  R4   |  5.1K Ω   |  SMD 0805   |
 |  C1   | 100nF   |  SMD 0805   |
 |  C2   |  10uF   |  SMD 0805   |
 |  C3   |  10uF   |  SMD 0805   |
@@ -47,7 +48,7 @@ New version on PCB has connectors for 1.3" SSD1306 OLED screen and BME280 sensor
 |  -   |  SSD1306 OLED   |  1.3" I2C bus 128x64px  |
 |  Reset   |  90 degree Tactile Button   |  4.5x4.5x7mm |
 |  Serial   |  2.54mm 4P header   | (optional)   |
-|  USB   |  microUSB female connector  | microUSB-5P-5.9-M   |
+|  USB   |  USB Type-C 6P female connector  |  |
 |  -   |  BME280 connector  | 90 degree 4P 2.54mm header   |
 
 ------
