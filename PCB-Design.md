@@ -28,7 +28,7 @@ New version of PCB has connectors for 1.3" SSD1306 OLED screen and BME280 sensor
 [2.54mm 90 degree female header](http://s.click.aliexpress.com/e/_s4xNOs)<br/>
 [2.54mm header (optional)](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 
-** PCBs can be ordered from PCBWay [here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_Weather_Station_Temperature_Sensor_Eve_Degree_Bosch_BME280.html).**
+## PCBs can be ordered from [PCBWay here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_Weather_Station_Temperature_Sensor_Eve_Degree_Bosch_BME280.html)!
 
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/HomeKid_weather_PCB_front.png" width="350">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/HomeKid_weather_PCB_back.png" width="350">
