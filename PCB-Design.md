@@ -52,9 +52,15 @@ New version of PCB has connectors for 1.3" SSD1306 OLED screen and BME280 sensor
 
 ------
 
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/v3.0.0.png" width="350">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6629.jpg" width="350">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6628.jpg" width="350">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6626.jpg" width="350">
+## ‼️The PCB designed for OLED screens with VCC-GND-SCL-SDA pinout! Screens with GND-VCC-SCL-SDA pinout is NOT compatible‼️
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/v3.0.0.png" width="450">
+
+
+## ‼️The PCB designed for BME280 with 4 pins! For the correct orientation of the BME280 and the sensor's connector please use these reference images‼️
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6629.jpg" width="450">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6628.jpg" width="450">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6626.jpg" width="450">
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)
