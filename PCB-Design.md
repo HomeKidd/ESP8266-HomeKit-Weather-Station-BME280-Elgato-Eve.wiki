@@ -30,8 +30,7 @@ New version of PCB has connectors for 1.3" SSD1306 OLED screen and BME280 sensor
 
 ## PCBs can be ordered from [PCBWay here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_Weather_Station_Temperature_Sensor_Eve_Degree_Bosch_BME280.html)!
 
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/HomeKid_weather_PCB_front.png" width="350">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/HomeKid_weather_PCB_back.png" width="350">
+
 
 
 |  Prefix |     Value     |    Package    |
@@ -52,5 +51,10 @@ New version of PCB has connectors for 1.3" SSD1306 OLED screen and BME280 sensor
 |  -   |  BME280 connector  | 90 degree 4P 2.54mm header   |
 
 ------
+
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/v3.0.0.png" width="350">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6629.jpg" width="350">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6628.jpg" width="350">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/IMG_6626.jpg" width="350">
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)
