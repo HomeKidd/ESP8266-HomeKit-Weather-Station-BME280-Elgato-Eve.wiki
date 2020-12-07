@@ -25,7 +25,13 @@ This project is based on ESP8266 modul, a cheap [Bosch BME280](http://s.click.al
 
 <a href="http://s.click.aliexpress.com/e/uTY0Z6C">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/BME280" width="350">
+</a> </br>
+
+### Please take attention when buying the sensor because BMP280 looks nearly the same as BME280 but it doesn't feature humidity readings!
+<a href="http://s.click.aliexpress.com/e/uTY0Z6C">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve/raw/master/images/bme_vs_bmp.jpg" width="450">
 </a> </br></br>
+
 
 
 **New Features in v2.x.x:**
