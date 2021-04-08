@@ -52,7 +52,13 @@ Other thing to mention is sadly **HomeKit NOT supports barometric pressure at th
 The sensor can be setup with an SSD1306 OLED screen that using `i2c bus` connection and `128x64px` resolution.
 `Temperature Display Units` can be changed between Celsius/Fahrenheit within Eve app. <br/> 
 The Barometric Pressure also
-will swicth to **inHg** instead of hPa! _(future release, its not working yet)_
+will swicth to **inHg** instead of hPa!
+
+# Display Type
+
+A lot of people reported errors, weird text/images with the "correct" SSD1306 display, so i've dig deeper into the problem: Chinese stores are selling SH1106 as SSD1306 OLED displays, they look similar but the driver is not the same! Now both SSD1306 and SH1106 screens are supported. 
+If you experiencing any weird text/image issues now you can **triple press the button to change between SSD1306 and SH1106 display types**, the ESP8266 will save the config and reboot with the correct setup and your display should work 😄 **Default display type is SSD1306!** 
+
  <br/> 
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/ElgatoEveDegree.PNG" width="350"/> </br></br>
